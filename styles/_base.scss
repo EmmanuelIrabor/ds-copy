@@ -1,0 +1,59 @@
+@import "mixins";
+@import "colors";
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-image: url("/images/bg_one.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+body.bg-two {
+  background-image: url("/images/bg_two.jpg");
+}
+body.bg-about {
+  background-image: url("/images/bg_about.jpg");
+}
+.comforter {
+  font-family: "Comforter", cursive;
+}
+.barcode {
+  font-family: "LibraBarcode128", monospace;
+}
+.big-text {
+  font-size: 18rem;
+  font-weight: 700;
+
+  @include respond(sm) {
+    font-size: 4rem;
+  }
+  @include respond(md) {
+    font-size: 4rem;
+  }
+  @include respond(lg) {
+    font-size: 4rem;
+  }
+}
+
+.mid-text {
+  font-size: 6rem;
+  font-weight: 700;
+
+  @include respond(sm) {
+    font-size: 2rem;
+  }
+  @include respond(md) {
+    font-size: 2rem;
+  }
+  @include respond(lg) {
+    font-size: 2rem;
+  }
+}
+.text-charcoal {
+  color: $color-charcoal;
+}
